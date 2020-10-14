@@ -11,3 +11,17 @@ Donem de alta un nou repositori amb la creació del git públic.
 Si tens commits que no has fet push el git status tu diu.
 
 $ git push origin master
+
+Deixes els arxius al origin per a que els teus companys de repositori ho tinguin.
+
+$ git fetch origin
+Mirem si algú ha fet canvis al origen
+
+$ git merge origin/master
+El merge fa que origin i master es fusionin.
+
+$ git remote -v
+
+Ens mostre els diferents servidors que tenim iniciats i configurats.
+
+![](https://user-images.githubusercontent.com/71660913/96020031-bcef4480-0e4d-11eb-8e92-536c01dfd810.png)
